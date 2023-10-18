@@ -1,29 +1,30 @@
 Voor de handmatige test heb ik de checklist van [The A11Y Project](https://www.a11yproject.com/) gebruikt. Ik heb ook hier de website van [De Koffiezaak](https://www.dekoffiezaak.nl/) gebruikt.
 
 # Keyboard test
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/702ec1f3-7dd0-47b8-82df-e067c222622e)
+
+![a11y_keyboard](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/f79f1416-9259-456b-8f1f-fa1ad25bb571)
 
 Voor dit criterium ben ik door de website heen gegaan met de tab key.
 
-Allereerst verschijnt deze button links boven in het scherm. Deze brengt je naar de tekst die midden op de pagina staat. 
+Allereerst verschijnt deze button links boven in het scherm. Deze brengt je naar de tekst die midden op de pagina staat.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/52bb6980-f8c9-4327-9204-8a4d781ee4be)
+![hoofdtekst](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/dc615d62-769c-4138-aa6f-6282920f3f91)
 
 Dan opent de 'Winkelwagen' rechts in het scherm. Wat ik bijzonder vindt, aangezien er geen enkele knop is waar je met de muis op kan klikken om dat te openen. Op de afbeelding zie je dat het artikel in de winkelwagen gefocused is door de gestippelde outline. Vervolgens kom je op de 'Winkelwagen' button. Dit zie je alleen niet, waardoor je geen idee heb of de button nou gefocused is of niet. Na een nieuwe tab sluit de 'Winkelwagen' weer.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/20879f4a-cbc4-4071-901c-e37c80e72fcc)
+![winkelwagen](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/26c2d867-ff44-4698-94bf-669c9970ada8)
 
 Daarna gaan we naar het navigatiemenu. De witte gestippelde outline laat nu zien dat dat element gefocused is.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/e8dc3d59-5c62-4b58-82c8-646109e9b4df)
+![nav_1](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/81c6d942-b006-4080-8b24-a5c004c7d254)
 
 Vervolgens gaat de tab door naar de volgende element in het menu. Ik vind dat de witte gestippelde outline helemaal duidelijk genoeg is.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/a7148f9b-62d5-4316-a619-67667dfc883c)
+![nav_2](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/c2442831-df8f-4def-b7ae-1cb963aaf1f1)
 
 In de onderstaande afbeelding is namelijk het tweede element uit de dropdown geselecteerd. Je moet alleen wel net weten dat je op de bovenste lijn moet letten.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/26d72ea4-d6bb-45eb-84cf-80459fa91a74)
+![nav_3](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/94236b35-d61b-4c81-bf9b-00dff8c92c91)
 
 Als je door het hele menu door bent getapt ga je een stukje naar beneden zodat je meer van de website kan lezen. Een nieuwe tab focused nu op de linkjes in de tekst.
 
