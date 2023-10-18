@@ -28,20 +28,18 @@ In de onderstaande afbeelding is namelijk het tweede element uit de dropdown ges
 
 Als je door het hele menu door bent getapt ga je een stukje naar beneden zodat je meer van de website kan lezen. Een nieuwe tab focused nu op de linkjes in de tekst.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/96eb84f3-8531-4d40-b7a0-08425aa54c0f)
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/b5237fb9-3dcd-4f3c-b472-de9e3d888196)
+![link_1](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/5073afc1-6005-421f-990d-581418208832)
+![link_2](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/c04ebe38-c41d-4cb1-9d9b-93668ffa413e)
 
-Daarna ga je door naar het inlog menu. De invoer voor je gebruikersnaam en wachtwoord is een stuk duidelijker, i.p.v. een dunne gestippelde uitline is het nu een solide dikke outline. Hierna heeft 'Wachtwoord vergeten' weer een zwart gestippele ouline.
+Daarna ga je door naar het inlog menu. De invoer voor je gebruikersnaam en wachtwoord is een stuk duidelijker, i.p.v. een dunne gestippelde uitline is het nu een solide dikke outline. Hierna heeft 'Wachtwoord vergeten' weer een zwart gestippele outline.
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/5b5fb228-6cc4-4573-8d6d-32bccf01c8a6)
+![inloggen](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/044fdd01-9503-42cb-bd3e-276f822d0b8d)
 
 Vervolgens hebben we weer een paar donkere buttons. Dat ze zijn gefocused is gewoon echt niet te zien. Ik heb wel na een paar keer er door heen getabt te hebben gezien dat de buttons ietjes, maar dan ook echt de nadruk op ietjes, donkerder worden. Maar dit is echt bijna niet te zien
 
-![image](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/4f0de33e-70d8-463c-83cf-c6f647d88f8d)
+![button](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/33e9ecc1-e6fd-4061-903b-094db5e0d354)
 
-De rest van de website gaat op dezelfde manier als wat ik hierboven allemaal heb beschreven. 
-
-
+De rest van de website gaat op dezelfde manier als wat ik hierboven allemaal heb beschreven. Je kan op een logische manier door de website heen tabben.
 
 
 
