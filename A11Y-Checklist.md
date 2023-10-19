@@ -41,7 +41,7 @@ Vervolgens hebben we weer een paar donkere buttons. Dat ze zijn gefocused is gew
 
 De rest van de website gaat op dezelfde manier als wat ik hierboven allemaal heb beschreven. Je kan op een logische manier door de website heen tabben.
 
-## Screen reader
+# Screen reader
 Ik heb de onderstaande extensie gebruikt om de website met een screen reader te testen.
 
 ![Screen_reader](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/b88b7965-318d-4dbe-b335-df0f0594f252)
@@ -68,7 +68,7 @@ De website van de Koffiezaak heeft deze Facebook link links onderin op hun pagin
 
 Tot slot, waarvan ik denk dat dit niet hoort is dat als de screen reader over sommige interactieve elementen gaat, zoals een input of button, leest hij achteraf: 'toegangscode: C' op. 
 
-## Interactive elements.
+# Interactive elements.
 
 Zoals al bij de keyboard test aangegeven, is het niet heel goed duidelijk wanneer een element actief is. Het verschil in kleur is minimaal. Eén van deze twee buttons is actief. 'Inloggen' is echt een héél klein beetje donkerder.
 
@@ -86,7 +86,7 @@ Wat wel goed is, is dat duidelijk is dat de onderstaande foto een zoekbalk is.
 
 ![Zoekbalk](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/4c930c6d-0434-4cd2-b608-6759bfc652cf)
 
-## Headings & landmarks
+# Headings & landmarks
 
 In de lighthouse test was ook al duidelijk geworden dat 'Mijn account' en 'Inloggen' allebei een `h3` zijn. Dit is niet goed. 'Inloggen' had een `h4` moeten zijn dan. Na het inspecteren ben ik er achtergekomen dat eigen voor bijna alle titels een `h3` is gemaakt. Ik kan geen `h2` vinden. De juiste volgorde zou dan `h2` > `h3` moeten zijn.
 
