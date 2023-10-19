@@ -41,14 +41,56 @@ Vervolgens hebben we weer een paar donkere buttons. Dat ze zijn gefocused is gew
 
 De rest van de website gaat op dezelfde manier als wat ik hierboven allemaal heb beschreven. Je kan op een logische manier door de website heen tabben.
 
+## Screen reader
+Ik heb de onderstaande extensie gebruikt om de website met een screen reader te testen.
 
+![Screen_reader](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/b88b7965-318d-4dbe-b335-df0f0594f252)
 
+Er zijn een aantal dingen mij op gevallen. De buitenste twee foto's uit het rijtje hebben geen alt tag. 
 
+![alt_1](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/50bbc4e4-5cf1-48d0-b0f2-f742e9d07f31)
 
+De twee middelste foto's hebben wel een alt tag. Maar ik denk niet dat die goed zijn.
 
+![alt_2](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/06d7b94a-07b8-45e9-b684-5104ef0007eb)
 
+Ook de onderstaande foto had geen alt tag.
 
+![alt_3](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/4389c445-a174-4da4-83fd-c9639cb3d436)
 
+De titel en de knop om te bestellen delen de zelfde naam. Ik denk dat dat duidelijker kan. Bijvoorbeeld: 'Naar winkelwagen', voor een betere onderscheid tussen de titel en de knop.
 
+![winkelwagen_2](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/2f2618b3-9cc8-478c-abef-a4452b004cd6)
+
+De website van de Koffiezaak heeft deze Facebook link links onderin op hun pagina. Dit had ook bijvoorbeeld: 'Like ons op Facebook' of iets in die richting kunnen zijn. Want nu noemt de screen reader de hele link op, terwijl dat geen nuttige informatie is. 
+
+![facebook](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/6db61fc5-0adf-4472-ac5f-bb30830c2187)
+
+Tot slot, waarvan ik denk dat dit niet hoort is dat als de screen reader over sommige interactieve elementen gaat, zoals een input of button, leest hij achteraf: 'toegangscode: C' op. 
+
+## Interactive elements.
+
+Zoals al bij de keyboard test aangegeven, is het niet heel goed duidelijk wanneer een element actief is. Het verschil in kleur is minimaal. Eén van deze twee buttons is actief. 'Inloggen' is echt een héél klein beetje donkerder.
+
+![buttons](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/ecbca97b-6b0d-4467-89ae-4e2cc6523af4)
+
+Wat wel goed is, is dat elke button dezelfde style heeft. Dus het is wel herkenbaar dat het om een button gaat. Het kleurverschil had alleen wel wat groter mogen zijn. 
+
+De links op deze website zijn herkenbaar door een underline. Dat is goed, want dat maakt duidelijk dat je er iets mee kan. Want wel verwarrend kan zijn is dat er een stukje tekst is dat ook een underline heeft. Dit kan verwarrend zijn, want bij de laatste kan je er dus niet op klikken. 
+
+![links](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/eea22a64-897f-4dca-9aa5-7f408da38053)
+
+Het zou beter zijn om in de tekst consistenter te zijn in om bijvoorbeeld bold voor tekst met een nadruk te houden en een underline voor de links. Maar niet alles door elkaar zoals hier boven. 
+
+Wat wel goed is, is dat duidelijk is dat de onderstaande foto een zoekbalk is. 
+
+![Zoekbalk](https://github.com/gitazeinstra/all-human-wcag-audit/assets/40466580/4c930c6d-0434-4cd2-b608-6759bfc652cf)
+
+## Headings & landmarks
+
+In de lighthouse test was ook al duidelijk geworden dat 'Mijn account' en 'Inloggen' allebei een `h3` zijn. Dit is niet goed. 'Inloggen' had een `h4` moeten zijn dan. Na het inspecteren ben ik er achtergekomen dat eigen voor bijna alle titels een `h3` is gemaakt. Ik kan geen `h2` vinden. De juiste volgorde zou dan `h2` > `h3` moeten zijn.
+
+Ik heb geprobeerd om met de screen reader via buttons en kopjes te navigeren. Dit gaat niet heel soepel. De enige knop is eigen de button voor 'Inloggen
+'. De rest zijn links. De screen reader onderscheidt dit dus. Als je via buttons zou willen navigeren kom je dus alleen bij 'Inloggen' Als je door de andere buttons wil navigeren moet je elke link af op de website. Navigeren door kopjes gaat gewoon op volgorde, aangezien toch alles een `h3` is. De hele website bestaat uit `div`'s en is dus niet semantisch. Ook zijn er geen roles toegewezen aan de `div`'s. Een screen reader kan dus niet naar specifieke landmark springen, waardoor de gebruiker geforceerd wordt om door de hele pagina te gaan. 
 
 
