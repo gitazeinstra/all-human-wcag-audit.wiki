@@ -1,0 +1,5 @@
+Ik heb mijn WCAG audit gepresenteerd, ik heb niet heel veel feedback gekregen van de tweedejaars student. We hebben het er wel over gehad dat een aria-label geen goede oplossing is, omdat er vaak andere oplossingen zijn zoals een alt tag. Ik had ook iets er in gezet over buttons en links met dezelfde styling dat de screen reader daar onderscheid tussen maakt, dat maakt niet uit omdat een button iets doet en een link je doorstuurt naar een andere pagina. 
+
+Over het algemeen waren mijn oplossingen goed, alleen bij één lighthouse onderdeel had ik geen oplossing, het probleem was een dubbele `id` en die kon ik niet vinden. Hij had het wel gevonden. De oplossing is gewoon een andere `id` naam geven. 
+
+Een goeie tip die we meekregen van hem was dat je de lighthouse test beter in incognito kan doen, omdat bijvoorbeeld extensies de test in de weg kunnen zitten.
